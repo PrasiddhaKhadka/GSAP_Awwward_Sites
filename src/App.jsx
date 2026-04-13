@@ -1,9 +1,13 @@
+import Navbar from "./components/Navbar"
+import HeroSection from "./sections/Herosection"
+
 function App() {
 
   return (
-    <>
-    <h1 className="bg-red-300 font-bold text-lg">Hello World</h1>
-     </>
+    <div>
+      <Navbar />
+      <HeroSection />
+    </div>
   )
 }
 
