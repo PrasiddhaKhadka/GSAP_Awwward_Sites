@@ -3,6 +3,7 @@ import HeroSection from "./sections/Herosection"
 import { ScrollTrigger } from "gsap/all"
 import gsap from "gsap"
 import MessageSection from "./sections/Messagesection"
+import FlavorSection from "./sections/Flavorsection"
 
 
 gsap.registerPlugin(ScrollTrigger)
@@ -14,7 +15,7 @@ function App() {
       <Navbar />
       <HeroSection />
       <MessageSection />
-      <div className="border border-red-800 h-dvh"></div>
+      <FlavorSection />
     </div>
   )
 }
